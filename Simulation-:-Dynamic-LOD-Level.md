@@ -1,6 +1,6 @@
 # Dynamic LOD Level
 
-* [실행 영상](https://www.youtube.com/watch?v=5yt_oEIlk-w)
+* [실행 영상](https://youtu.be/wdPkI-b_S0U)
 
 ***
 
