@@ -1,6 +1,6 @@
 # G-Buffer Level
 
-* [실행 영상](https://youtu.be/Wr45MwaKM58)
+* [실행 영상](https://youtu.be/dSnNIYz0rLg)
 
 ***
 
