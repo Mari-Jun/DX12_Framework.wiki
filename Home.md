@@ -10,5 +10,6 @@ Welcome to the DX12_Framework wiki!
 * __No.003 : [Instancing level](https://github.com/Mari-Jun/DX12_Framework/wiki/Simulation-:-Instancing-Level)__
 * __No.004 : [Normal map level](https://github.com/Mari-Jun/DX12_Framework/wiki/Simulation-:-Normal-map-Level)__
 * __No.005 : [Multi camera level](https://github.com/Mari-Jun/DX12_Framework/wiki/Simulation-:-Multi-camera-Level)__
+* __No.006 : [G-Buffer level](https://github.com/Mari-Jun/DX12_Framework/wiki/Simulation-:-G-Buffer-Level)__
 
 ***
