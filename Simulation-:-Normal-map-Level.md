@@ -4,15 +4,16 @@
 
 ***
 
-DirectX12에서는 Mesh를 그리기 위해서는 정점 정보를 파이프라인에 제출해야 한다.
+normal은 조명과 같은 곳에 쓰인다.
 
-여기서 Instancing을 사용하지 않는다면 같은 Mesh를 사용하는 1,000개의 Actor가 있다면 Actor 1개당 1번씩 정점 정보를 제출하는 낭비가 심한 행동을 한다.
+보통 normal값은 Mesh의 정점에 있기 마련인데, 게임은 최적화를 위해 Low polygon을 많이 사용하고, Texture를 통해서 Detail한 정보를 보여준다.
 
-이를 위해서 Mesh의 정점 정보를 한번만 제출하고 각 Actor의 World Matrix를 곱하여 Level을 Rendering하는 Instancing을 사용하는 것이 효율적일 것이다.
+low polygon의 정점은 한정적이고 이 정보를 통해서 interpolation을 하고 pixel shader에서 조명 계산을 한다. 
+따라서 Texture로 표현한 Mesh는 보다 밋밋하게 보일 수 있다.
+
+그래서 normal map이 존재한다. 이 normal map을 사용하게 되면 정점의 texture좌표 정보를 통해서 이 map에 참조하여 normal 값을 얻어온 뒤 그 normal값으로 조명 계산을 한다.
 
 ***
-이 Level은 Instancing을 사용하여 약 20,000개의 정점(LOD 사용 최소 약 2,000개 정점)을 가진 Dragon을 1개 ~ 125,000개 까지 그릴 수 있다.
+다음 사진은 Normal map을 사용하지 않은 mesh(왼쪽) 과 사용한 mesh(오른쪽)을 비교한 모습이다.
 
-Instancing을 하는 것을 보여주는 것에 중점을 두기 위해서 그림자는 비활성화 하였다.
-
-![image](https://user-images.githubusercontent.com/34498116/171094117-fd7442bd-1c96-4534-86a7-be6fa18ceb12.png)
+![image](https://user-images.githubusercontent.com/34498116/171792863-782347d4-725d-43ff-b4a4-3c42c858478b.png)
