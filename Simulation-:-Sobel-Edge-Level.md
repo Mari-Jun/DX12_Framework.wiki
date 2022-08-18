@@ -14,6 +14,7 @@ Sobel Edge는 윤곽선 검출을 통해서 만들어진다.
 따라서 Sobel Edge 효과도 Compute Shader를 통해서 만들게 되면 효과적이다.
 
 검출을 위해서는 본인 픽셀 기준 본인 + 주위 8개의 Pixel값을 얻어야 한다. 그리고 아래 그림과 같은 식을 통해서 편미분계수를 구하게 된다.
+
 ![image](https://user-images.githubusercontent.com/34498116/185301460-7d5bde51-2bb5-43f9-b4e5-ff734fbf4a38.png) - [출처](https://homepages.inf.ed.ac.uk/rbf/HIPR2/sobel.htm)
 
 그 후 수평과, 수직을 혼합하여 최종 결과 값을 얻게 된다.
